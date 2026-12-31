@@ -58,7 +58,7 @@ export function AdminLogin({ onAuthenticated, onGoPublic }: AdminLoginProps) {
               autoComplete="username"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admincr@gmail.com"
+              placeholder="admin@example.com"
               className="w-full rounded-xl border border-slate-600 bg-slate-900 px-3.5 py-2.5 text-sm text-white placeholder:text-slate-500 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/30"
             />
           </div>

@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+/* =====================================================================
+ * CivicResolve Design System — Blue & White Public-Service Theme
+ * ===================================================================== */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Civic Blue Primary Scale */
+  --color-civic-50: #eff6ff;
+  --color-civic-100: #dbeafe;
+  --color-civic-200: #bfdbfe;
+  --color-civic-300: #93c5fd;
+  --color-civic-500: #3b82f6;
+  --color-civic-600: #2563eb;
+  --color-civic-700: #1d4ed8;
+  --color-civic-800: #1e40af;
+  --color-civic-900: #1e3a8a;
+
+  /* Neutral Surfaces */
+  --color-surface-canvas: #f8fafc;
+  --color-surface-card: #ffffff;
+  --color-surface-muted: #f1f5f9;
+  --color-border-subtle: #e2e8f0;
+  --color-border-focus: #2563eb;
+
+  /* Semantic Radius & Elevation */
+  --radius-card: 1.25rem;
+  --radius-control: 0.75rem;
+  --radius-pill: 9999px;
+}
+
+:root {
+  color-scheme: light;
+  --cr-primary: #1d4ed8;
+  --cr-primary-hover: #1e40af;
+  --cr-primary-soft: #eff6ff;
+  --cr-surface: #ffffff;
+  --cr-canvas: #f8fafc;
+  --cr-border: #e2e8f0;
+  --cr-ink: #0f172a;
+  --cr-ink-muted: #475569;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--cr-canvas);
+  color: var(--cr-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Consistent accessible focus ring */
+:where(button, a, input, select, textarea):focus-visible {
+  outline: 2px solid var(--cr-primary);
+  outline-offset: 2px;
+}
+
+.cr-card {
+  background-color: var(--cr-surface);
+  border: 1px solid var(--cr-border);
+  border-radius: 1.25rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.cr-btn-primary {
+  background-color: var(--cr-primary);
+  color: #ffffff;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  transition: background-color 150ms ease, transform 120ms ease;
+}
+.cr-btn-primary:hover {
+  background-color: var(--cr-primary-hover);
+}
+.cr-btn-primary:active {
+  transform: scale(0.99);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}

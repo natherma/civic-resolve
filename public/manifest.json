@@ -1,0 +1,17 @@
+{
+  "name": "CivicResolve — Tamil Nadu Civic Tracker",
+  "short_name": "CivicResolve",
+  "description": "Report civic issues, track ward tickets, and collaborate with your Tamil Nadu municipality.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "./images/hero-civic-tn.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
